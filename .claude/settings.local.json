@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx skills *)",
+      "Bash(xargs sed -i '' 's/com\\\\.dojo\\\\.live\\\\.coding/com.sabinaioana25.transactions/g')"
+    ]
+  }
+}

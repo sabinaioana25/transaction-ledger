@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "skills": {
+    "compose-multiplatform-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "skillPath": "skills/compose-multiplatform-patterns/SKILL.md",
+      "computedHash": "bb1c2a3397b144a0a5ac4f6c4bcb44514ec52a7020becd794eeceb62eee69b0d"
+    },
+    "kmp-compose-multiplatform": {
+      "source": "felipechaux/kmp-compose-multiplatform-skill",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/kmp-compose-multiplatform/SKILL.md",
+      "computedHash": "b73a295ccbf99520eb4cb090c9bfae2d97d0b7b5b27b4fccbc469bec04656247"
+    }
+  }
+}
